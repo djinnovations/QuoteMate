@@ -1,0 +1,6 @@
+// Set TEAM_ID to your Apple Developer team to run on a physical iPhone.
+TEAM_ID =
+PRODUCT_NAME = QuoteMate
+PRODUCT_BUNDLE_IDENTIFIER = com.djphy.quotemate.app
+MARKETING_VERSION = 0.1.0
+CURRENT_PROJECT_VERSION = 1
